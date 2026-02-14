@@ -1,0 +1,16 @@
+@import url("./desktop.css") only screen and (min-width: 1100px);
+@import url("./tablet.css") only screen and (min-width: 824px) and
+  (max-width: 1100px);
+@import url("./mobile.css") only screen and (max-width: 824px);
+@import url("../css/setting.css");
+
+:root {
+  --bgColor: #0223c7;
+}
+
+body{
+  background-color: #f1f1f3;
+  transition: 300ms;
+}
+
+

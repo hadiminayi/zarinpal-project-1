@@ -1,0 +1,654 @@
+header {
+  width: auto;
+  background-color: #ffffffe6;
+  padding: 8px 16px;
+  backdrop-filter: blur(100px);
+  border-bottom: 1px solid rgba(25, 25, 26, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  .header {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 8px 16px;
+    .logo img {
+      width: 108px;
+      cursor: pointer;
+    }
+    nav,
+    ul {
+      display: none;
+    }
+    .btn button {
+      display: none;
+    }
+  }
+}
+
+/* ----------------------------------------------------------- */
+
+main {
+  width: 100%;
+}
+
+.banner {
+  width: 97%;
+  background-color: #19191a;
+  border-radius: 40px;
+  margin: 0 auto;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.banner #top-banner {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+.banner .banner-tow {
+  width: 80%;
+  padding-top: 50px;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+.banner .banner-tow .imges-banner img {
+  filter: drop-shadow(0 0 200px blue);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.banner .banner-tow .text-banner .title-text-banner {
+  display: flex;
+  align-items: center;
+  background-color: rgb(46, 45, 45);
+  padding: 4px 8px;
+  border-radius: 40px;
+  gap: 10px;
+  p {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    color: #fff;
+  }
+  span {
+    display: none;
+  }
+  svg {
+    cursor: pointer;
+  }
+}
+.banner .banner-tow .text-banner h1 {
+  margin: 30px 0;
+  font-size: 20px;
+}
+.banner .banner-tow .text-banner p {
+  color: rgb(181, 180, 180);
+  font-size: 12px;
+  line-height: 30px;
+  margin-bottom: 20px;
+}
+
+.banner .banner-tow .text-banner .btn-banner button {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background-color: var(--bgColor);
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-family: "zarin";
+  cursor: pointer;
+  transition: 300ms;
+  &:hover {
+    background-color: blue;
+  }
+}
+
+/* ------------------------------------------------------- */
+.products {
+  width: 97%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  margin: 0 auto;
+  margin-top: 100px;
+  gap: 20px;
+}
+.products .pro {
+  background-color: #fff;
+  border-radius: 40px;
+  text-align: center;
+  padding: 40px 24px;
+  h2 {
+    margin: 10px 0;
+    font-size: 15px;
+  }
+  p {
+    font-size: 12px;
+    line-height: 30px;
+  }
+}
+
+/* ------------------------------------------------------------ */
+
+.banner-secend {
+  width: 97%;
+  background-color: #fff;
+  border-radius: 40px;
+  margin: 0 auto;
+  margin-top: 100px;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+}
+.banner-secend .banner-secend-in {
+  width: 95%;
+  border-radius: 40px;
+  background-color: #f1f1f3;
+  padding: 16px 14px 40px 16px;
+}
+
+.banner-secend .banner-secend-in .banner-secend-in-tow {
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  text-align: center;
+}
+.banner-secend .banner-secend-in .banner-secend-in-tow .text-banner-secend h2 {
+  margin: 30px 0;
+  font-size: 15px;
+}
+.banner-secend
+  .banner-secend-in
+  .banner-secend-in-tow
+  .text-banner-secend
+  .title {
+  font-size: 12px;
+}
+.banner-secend .banner-secend-in .banner-secend-in-tow .text-banner-secend p {
+  margin-bottom: 30px;
+  line-height: 30px;
+  font-size: 10px;
+}
+
+.banner-secend
+  .banner-secend-in
+  .banner-secend-in-tow
+  .text-banner-secend
+  .btn-banner-secend {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.banner-secend
+  .banner-secend-in
+  .banner-secend-in-tow
+  .text-banner-secend
+  .btn-banner-secend
+  button {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background-color: var(--bgColor);
+  border: none;
+  color: #fff;
+  font-size: 12px;
+  font-family: "zarin";
+  cursor: pointer;
+  transition: 300ms;
+  &:hover {
+    background-color: blue;
+  }
+}
+.banner-secend
+  .banner-secend-in
+  .banner-secend-in-tow
+  .text-banner-secend
+  .btn-banner-secend
+  .btn-secend-banner-tow {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background-color: transparent;
+  border: 2px solid grey !important;
+  border: none;
+  color: black;
+  font-size: 12px;
+  font-family: "zarin";
+  cursor: pointer;
+  transition: 300ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.banner-secend
+  .banner-secend-in
+  .banner-secend-in-tow
+  .imges-banner-secend
+  img {
+  max-width: 100%;
+  height: 100%;
+}
+.banner-secend .banner-secend-in .banner-secend-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.banner-secend .banner-secend-in .banner-secend-list div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 12px;
+}
+/* -------------------------------------------------------------------- */
+
+.banner-black {
+  width: 97%;
+  background-color: black;
+  border-radius: 40px;
+  margin: 0 auto;
+  margin-top: 100px;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+}
+.banner-black .banner-black-tow {
+  width: 95%;
+  border-radius: 40px;
+  background-color: #19191a;
+  padding: 16px 14px 40px 16px;
+}
+
+.banner-black .banner-black-tow .banner-black-imges-text {
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.banner-black .banner-black-tow .banner-black-imges-text h2 {
+  color: #fff;
+  margin: 30px 0;
+  font-size: 18px;
+}
+.banner-black .banner-black-tow .banner-black-imges-text p {
+  color: rgb(181, 180, 180);
+  font-size: 12px;
+  line-height: 30px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+.banner-black .banner-black-tow .banner-black-imges-text .title-banner-black {
+  color: rgb(181, 180, 180);
+  font-size: 12px;
+}
+
+.banner-black
+  .banner-black-tow
+  .banner-black-imges-text
+  .banner-black-imges
+  img {
+  width: 100%;
+  height: 100%;
+}
+
+.banner-black
+  .banner-black-tow
+  .banner-black-imges-text
+  .text-banner-black
+  .banner-black-btn
+  a {
+  padding: 15px 15px;
+  border-radius: 999px;
+  background-color: #fff;
+  border: none;
+  color: black;
+  font-size: 12px;
+  font-family: "zarin";
+  text-decoration: none;
+}
+
+/* ------------------------------------------------ */
+
+.massage-users {
+  width: 100%;
+  text-align: center;
+  h2 {
+    margin-bottom: 30px;
+  }
+  p {
+    font-size: 15px;
+  }
+}
+
+.massage-users .users {
+  width: 97%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  margin: 0 auto;
+  margin-top: 30px;
+}
+
+.massage-users .users .users-card {
+  padding: 40px;
+  background-color: #ffffffbf;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  margin: 10px 10px;
+}
+
+.massage-users .users .users-card p.p-book {
+  margin: 20px 0;
+  line-height: 25px;
+  font-size: 12px;
+}
+
+.massage-users .users .users-card p {
+  margin: 8px 0;
+}
+
+.massage-users .users .users-card .user {
+  display: flex;
+  gap: 10px;
+}
+.massage-users .users .users-card .user img {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* ------------------------------------------------------- */
+
+.zarinpal-family {
+  width: 97%;
+  background-color: #0a33ff;
+  border-radius: 40px;
+  margin: 0 auto;
+  margin-top: 100px;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.zarinpal-family .bg-family {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.zarinpal-family .bg-family img {
+  width: 90%;
+  height: 90%;
+}
+
+.zarinpal-family .family-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.zarinpal-family .family-text .imges-family {
+  background-color: #fff;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.zarinpal-family .family-text h2 {
+  margin: 30px 0;
+  font-size: 20px;
+  color: #fff;
+}
+.zarinpal-family .family-text p {
+  color: #fff;
+  font-size: 12px;
+  margin-bottom: 40px;
+}
+.zarinpal-family .family-text .family-link a {
+  padding: 15px 20px;
+  border-radius: 999px;
+  background-color: #fff;
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  transition: 300ms;
+  &:hover {
+    background-color: rgb(232, 231, 231);
+  }
+}
+
+/* --------------------------------------------------------- */
+
+.admin {
+  width: 80%;
+  background-color: #f9f9fb;
+  border-radius: 30px;
+  padding: 40px;
+  margin: 100px auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.admin .text-admin h3 {
+  margin: 20px 0;
+  font-size: 18px;
+}
+.admin .text-admin p {
+  font-size: 12px;
+  line-height: 30px;
+}
+
+.admin .btn-admin a {
+  padding: 12px 24px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  background-color: rgb(238, 236, 236);
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* -------------------------------------------------------- */
+
+footer {
+  width: 80%;
+  margin: 100px auto 0 auto;
+}
+
+footer .footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .footer-top .lits-oun {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  ul {
+    list-style: none;
+    h3 {
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+    a {
+      text-decoration: none;
+      line-height: 35px;
+      color: rgb(81, 81, 81);
+      font-size: 14px;
+      transition: 300ms;
+      &:hover {
+        color: blue;
+      }
+    }
+  }
+}
+
+footer .footer-top .enmad {
+  background-image: url("../enmad-zarin.png");
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 104px;
+  height: 120px;
+}
+
+footer .footer-bottom {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(213, 212, 212);
+  padding-bottom: 20px;
+}
+footer .footer-bottom .logo-footer img {
+  width: 7rem;
+}
+
+footer .footer-bottom .icon-footer {
+  display: flex;
+  gap: 20px;
+}
+
+footer .footer-end {
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+  color: rgb(70, 70, 70);
+  font-size: 14px;
+}
+
+.menu-mobile {
+  width: 100%;
+  height: 350px;
+  background-color: #fff;
+  padding: 20px 30px;
+  position: fixed;
+  top: 0;
+  z-index: 9999;
+  overflow: auto;
+  transform: translateY(-110%);
+  transition: 300ms;
+}
+
+.menu-mobile .first-mobile-menu {
+  display: flex;
+  justify-content: space-between;
+  .close-box {
+    font-size: 20px;
+    fill: none;
+    overflow: hidden;
+    color: gray;
+  }
+}
+.menu-mobile .list-mobile-menu {
+  ul {
+    list-style: none;
+    li {
+      padding-top: 30px;
+      a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+/* ------------------------------------------------------------------------ */
+
+
+.accordion {
+  width: 97%;
+  display: flex;
+  justify-content: center;
+  margin:  0 auto;
+  .accordin-zarinpal {
+    width: inherit;
+    .aco {
+      width: 100%;
+      background-color: #fff;
+      padding: 40px;
+      border-radius:20px;
+      margin-bottom: 10px;
+      max-height: 100px;
+      overflow: hidden;
+      cursor: pointer;
+      transition:max-height 0.5s ease;
+      .title-aco{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        margin-bottom: 30px;
+        h2{
+          font-size: 20px;
+        }
+      }
+      .paragraf ol li{
+        padding-top: 10px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* /////////////////////////////////////////////////////////////////////////// */
+
+.active{
+  transform: translateY(0);
+}
+
+
+
+.activedrop{
+  transform: rotate(-180deg);
+}
+
+.fa-chevron-down{
+  transition: 300ms;
+}
+
+/* -----------------------------------end */
